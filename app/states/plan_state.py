@@ -1,5 +1,6 @@
+from typing import TypedDict
+
 import reflex as rx
-from typing import TypedDict, Literal
 
 
 class Recipe(TypedDict):
@@ -70,7 +71,7 @@ class PlanState(rx.State):
                     new_list[category] = []
                 for ingredient in recipe["ingredients"]:
                     if not any(
-                        (item["name"] == ingredient for item in new_list[category])
+                        item["name"] == ingredient for item in new_list[category]
                     ):
                         new_list[category].append(
                             {"name": ingredient, "checked": False}

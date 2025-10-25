@@ -1,0 +1,6 @@
+# Development dependencies
+-r requirements.txt
+
+# Code quality and linting
+ruff==0.9.1
+

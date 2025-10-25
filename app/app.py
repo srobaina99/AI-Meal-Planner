@@ -1,13 +1,12 @@
 import reflex as rx
-from app.states.chat_state import ChatState
-from app.states.profile_state import ProfileState
-from app.states.plan_state import PlanState
+
 from app.components.chat import chat_interface
+from app.components.dashboard import dashboard_page
 from app.components.navbar import navbar
 from app.components.profile import profile_page
-from app.components.dashboard import dashboard_page
-from app.components.shopping import shopping_page
 from app.components.recipe_details import recipe_details_page
+from app.components.shopping import shopping_page
+from app.states.profile_state import ProfileState
 
 
 def index() -> rx.Component:

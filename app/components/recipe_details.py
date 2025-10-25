@@ -1,5 +1,6 @@
 import reflex as rx
-from app.states.plan_state import PlanState, Recipe
+
+from app.states.plan_state import PlanState
 
 
 def recipe_details_page() -> rx.Component:

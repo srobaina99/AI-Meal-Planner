@@ -1,5 +1,6 @@
 import reflex as rx
-from app.states.profile_state import ProfileState, HouseholdMember
+
+from app.states.profile_state import HouseholdMember, ProfileState
 
 DIETARY_OPTIONS = ["Vegetarian", "Vegan", "Gluten-Free", "Dairy-Free", "Nut Allergy"]
 

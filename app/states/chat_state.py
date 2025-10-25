@@ -1,7 +1,9 @@
-import reflex as rx
 import datetime
-from typing import TypedDict, Literal
 import json
+from typing import Literal, TypedDict
+
+import reflex as rx
+
 from app.services.ai_service import get_meal_plan_response
 from app.states.profile_state import ProfileState
 

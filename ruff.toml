@@ -1,0 +1,45 @@
+# Ruff configuration for AI Meal Planner
+# Documentation: https://docs.astral.sh/ruff/
+
+# Exclude common directories
+extend-exclude = [".web", ".states", "venv", "build", "dist"]
+
+# Set line length to 88 (Black's default)
+line-length = 88
+
+# Target Python 3.10+ (Reflex requirement)
+target-version = "py310"
+
+[lint]
+# Enable essential rules
+select = [
+    "E",   # pycodestyle errors
+    "F",   # pyflakes
+    "I",   # isort (import sorting)
+    "N",   # pep8-naming
+    "UP",  # pyupgrade (modern Python syntax)
+    "B",   # flake8-bugbear (common bugs)
+    "C4",  # flake8-comprehensions
+    "SIM", # flake8-simplify
+]
+
+# Ignore specific rules that might be too strict for rapid development
+ignore = [
+    "E501",  # Line too long (let formatter handle it)
+    "B008",  # Do not perform function calls in argument defaults (common in Reflex)
+]
+
+# Allow autofix for all enabled rules
+fixable = ["ALL"]
+unfixable = []
+
+[format]
+# Use double quotes for strings
+quote-style = "double"
+
+# Indent with spaces
+indent-style = "space"
+
+# Use Unix line endings
+line-ending = "lf"
+
