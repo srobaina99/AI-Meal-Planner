@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+---
+
+Be extremely clean in the root of the project, NEVER add innecesary files. If you need to create something in the root ask explicit permission

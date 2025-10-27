@@ -30,7 +30,7 @@ def navbar() -> rx.Component:
                 href="/",
             ),
             rx.el.nav(
-                nav_link("Chat", "/"),
+                nav_link("Chat", "/chat"),
                 nav_link("Dashboard", "/dashboard"),
                 nav_link("Shopping List", "/shopping"),
                 nav_link("Profile", "/profile"),
